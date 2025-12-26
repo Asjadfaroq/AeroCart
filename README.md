@@ -1,39 +1,54 @@
 # AeroCart
 
-AeroCart is a modern, high-performance e-commerce frontend built with React, Vite, and Redux Toolkit. It is designed for selling fan products but can be easily adapted for any inventory.
+A modern, high-performance e-commerce platform built with React, Vite, Redux Toolkit, and Tailwind CSS. AeroCart features a comprehensive Admin Dashboard for managing inventory and orders, alongside a responsive, feature-rich Customer Storefront.
 
 ## Features
 
-- **Customer Storefront**: Browse products, manage cart, checkout, and order tracking.
-- **Admin Dashboard**: Comprehensive management for products, categories, orders, and stock.
-- **Responsive Design**: Built with Tailwind CSS and Material UI for a seamless mobile and desktop experience.
-- **Performance**: Powered by Vite for lightning-fast development and production builds.
+### 🛍️ Customer Storefront
+- **Responsive Design**: Seamless experience across mobile, tablet, and desktop devices.
+- **Product Browsing**: Advanced filtering, search, and category navigation.
+- **Shopping Experience**: Full cart management, checkout flow, and order tracking.
+- **User Accounts**: Profile management, order history, and saved preferences.
+
+### ⚙️ Admin Dashboard
+- **Dashboard Overview**: Visual charts and metrics for sales, revenue, and customer growth.
+- **Product Management**: Create, edit, and delete products with image uploads and stock tracking.
+- **Order Management**: View and update order status, manage shipments, and handle returns.
+- **User Management**: Manage customer accounts and administrative access.
 
 ## Tech Stack
 
-- **Frontend**: React 18, Vite
-- **State Management**: Redux Toolkit, Redux Persist
-- **Styling**: Tailwind CSS, Material UI, Styled Components
-- **Data**: Axios, React Query patterns
-- **Charts**: Chart.js, Recharts
+- **Frontend**: [React 18](https://reactjs.org/), [Vite](https://vitejs.dev/)
+- **State Management**: [Redux Toolkit](https://redux-toolkit.js.org/), Redux Persist
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/), Material UI
+- **Data Fetching**: Axios
+- **Visualization**: Chart.js, Recharts
 
 ## Getting Started
 
-1.  **Install Dependencies**
-    ```bash
-    npm install
-    ```
+Follow these steps to set up the project locally.
 
-2.  **Configure Environment**
-    Create a `.env` file in the root directory:
-    ```env
-    VITE_BACKEND_DOMAIN_NAME=http://localhost:5000
-    ```
+### 1. Install Dependencies
 
-3.  **Run Locally**
-    ```bash
-    npm run dev
-    ```
+```bash
+npm install
+```
+
+### 2. Configure Environment
+
+Create a `.env` file in the root directory and configure your API endpoint:
+
+```env
+VITE_BACKEND_DOMAIN_NAME=http://localhost:5000
+```
+
+### 3. Run Locally
+
+Start the development server:
+
+```bash
+npm run dev
+```
 
 ## License
 
